@@ -1,0 +1,133 @@
+.payment-dialog-backdrop {
+  position: fixed;
+  z-index: 1300;
+  inset: 0;
+  display: grid;
+  padding: 20px;
+  place-items: center;
+  background: rgba(15, 35, 29, 0.48);
+}
+
+.payment-dialog-scrim {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: transparent;
+  cursor: default;
+}
+
+.payment-dialog {
+  position: relative;
+  z-index: 1;
+  width: min(390px, 100%);
+  padding: 28px;
+  border: 1px solid #e2e8dd;
+  border-radius: 10px;
+  background: #fffdf8;
+  box-shadow: 0 18px 55px rgba(13, 35, 28, 0.2);
+}
+
+.payment-dialog-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid #d9e2d4;
+  border-radius: 50%;
+  color: #40584d;
+  background: #fff;
+  cursor: pointer;
+  font-size: 19px;
+}
+
+.payment-dialog h2 {
+  margin: 0 35px 7px 0;
+  color: #183d30;
+  font-family: var(--font-heading);
+  font-size: 19px;
+}
+
+.payment-dialog > p {
+  margin: 0;
+  color: #687970;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.payment-dialog-options {
+  display: grid;
+  margin-top: 21px;
+  gap: 10px;
+}
+
+.payment-dialog-option {
+  display: flex;
+  min-height: 54px;
+  padding: 10px 14px;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e2e8dd;
+  border-radius: 6px;
+  color: #183d30;
+  background: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.payment-dialog-option:hover {
+  border-color: var(--color-green);
+  background: #f7faf3;
+}
+
+.payment-dialog-option.paypal:hover {
+  border-color: #d7a800;
+  background: #fffaf0;
+}
+
+.payment-dialog-logo {
+  display: grid;
+  width: 34px;
+  height: 30px;
+  flex: 0 0 34px;
+  place-items: center;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 800;
+}
+
+.payment-dialog-logo.saspay-logo {
+  width: 36px;
+  height: 30px;
+  flex: 0 0 36px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.payment-dialog-logo.saspay-logo img {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: 34px;
+}
+
+.paypal-logo {
+  color: #fff;
+  background: #003087;
+  text-shadow: 1px 1px #009cde;
+}
+
+@media (max-width: 480px) {
+  .payment-dialog {
+    padding: 25px 20px;
+  }
+}

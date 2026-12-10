@@ -1,0 +1,105 @@
+.cookie-consent {
+  position: fixed;
+  z-index: 1200;
+  right: 24px;
+  bottom: 24px;
+  left: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: min(100% - 48px, 1040px);
+  margin-inline: auto;
+  padding: 18px 22px;
+  border: 1px solid rgba(18, 109, 80, 0.16);
+  border-radius: 16px;
+  color: var(--color-ink);
+  background: var(--color-white);
+  box-shadow: 0 16px 48px rgba(19, 45, 41, 0.2);
+}
+
+.cookie-consent-message {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.cookie-consent-icon {
+  flex: 0 0 auto;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.cookie-consent-message p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.cookie-consent-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 10px;
+}
+
+.cookie-consent-actions button {
+  min-height: 42px;
+  padding: 0 18px;
+  border: 1px solid var(--color-green);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.cookie-consent-actions button:hover {
+  transform: translateY(-1px);
+}
+
+.cookie-reject {
+  color: var(--color-green-dark);
+  background: transparent;
+}
+
+.cookie-reject:hover {
+  background: rgba(18, 109, 80, 0.08);
+}
+
+.cookie-accept {
+  color: #fff;
+  background: var(--color-green);
+}
+
+.cookie-accept:hover {
+  background: var(--color-green-dark);
+}
+
+:root[data-theme='dark'] .cookie-consent {
+  border-color: var(--theme-border);
+  background: var(--theme-surface);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+}
+
+:root[data-theme='dark'] .cookie-reject {
+  color: var(--color-ink);
+}
+
+@media (max-width: 640px) {
+  .cookie-consent {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    width: auto;
+    padding: 16px;
+  }
+
+  .cookie-consent-actions button {
+    flex: 1;
+  }
+}

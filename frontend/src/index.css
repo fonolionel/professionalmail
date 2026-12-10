@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --color-ink: #132d29;
+  --color-muted: #60736e;
+  --color-green: #126d50;
+  --color-green-dark: #0a4b39;
+  --color-lime: #d3ef75;
+  --color-cream: #f7f8f2;
+  --color-white: #ffffff;
+  --font-body: 'DM Sans', 'Segoe UI', sans-serif;
+  --font-heading: 'Manrope', 'Segoe UI', sans-serif;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-ink: #edf3ef;
+  --color-muted: #a7b6ae;
+  --color-green: #6bc9a2;
+  --color-green-dark: #194d39;
+  --color-lime: #d3ef75;
+  --color-cream: #101815;
+  --color-white: #19231f;
+  --theme-surface: #19231f;
+  --theme-surface-raised: #202d27;
+  --theme-surface-soft: #151f1b;
+  --theme-border: #34453d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background: var(--color-cream);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='dark'] body {
+  color: var(--color-ink);
+  background: var(--color-cream);
+}
+
+body,
+button,
+input {
+  font-family: var(--font-body);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #85b72f;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--color-ink);
+  background: var(--color-lime);
+}
+
+@media (max-width: 767px) {
+  body input:not([type="checkbox"]):not([type="radio"]),
+  body select,
+  body textarea {
+    font-size: 16px;
+  }
+}
+
+/* Dark theme surfaces and text across the public site and account pages. */
+:root[data-theme='dark'] .site-header {
+  border-color: var(--theme-border);
+  background: rgba(16, 24, 21, 0.96);
+}
+
+:root[data-theme='dark'] .nav-links > a,
+:root[data-theme='dark'] .nav-solutions > a,
+:root[data-theme='dark'] .nav-actions .language-toggle,
+:root[data-theme='dark'] .language-toggle button,
+:root[data-theme='dark'] .nav-greeting,
+:root[data-theme='dark'] .nav-solutions-mobile-toggle,
+:root[data-theme='dark'] .footer-column a,
+:root[data-theme='dark'] .footer-contact-line,
+:root[data-theme='dark'] .footer-brand-column p {
+  color: var(--color-muted);
+}
+
+:root[data-theme='dark'] .nav-solutions-dropdown,
+:root[data-theme='dark'] .login-dialog,
+:root[data-theme='dark'] .password-reset-card,
+:root[data-theme='dark'] .domain-search,
+:root[data-theme='dark'] .domain-result,
+:root[data-theme='dark'] .domain-search-extension,
+:root[data-theme='dark'] .domain-search-extension-list,
+:root[data-theme='dark'] .domain-cart-panel,
+:root[data-theme='dark'] .domain-cart-dialog,
+:root[data-theme='dark'] .domain-cart-item,
+:root[data-theme='dark'] .public-offer-card,
+:root[data-theme='dark'] .email-plan-card,
+:root[data-theme='dark'] .hosting-plan-card,
+:root[data-theme='dark'] .admin-metric-card,
+:root[data-theme='dark'] .checkout-state,
+:root[data-theme='dark'] .offer-card,
+:root[data-theme='dark'] .payment-panel,
+:root[data-theme='dark'] .admin-profile-pill,
+:root[data-theme='dark'] .admin-panel,
+:root[data-theme='dark'] .admin-service-card,
+:root[data-theme='dark'] .admin-form-panel,
+:root[data-theme='dark'] .admin-create-form,
+:root[data-theme='dark'] .admin-modal,
+:root[data-theme='dark'] .admin-table-wrap {
+  border-color: var(--theme-border);
+  color: var(--color-ink);
+  background: var(--theme-surface);
+}
+
+:root[data-theme='dark'] .hero-section,
+:root[data-theme='dark'] .public-offers-page,
+:root[data-theme='dark'] .checkout-page {
+  background:
+    radial-gradient(ellipse at 90% 8%, rgba(54, 105, 78, 0.2), transparent 34%),
+    var(--color-cream);
+}
+
+:root[data-theme='dark'] .trust-strip,
+:root[data-theme='dark'] .solutions-section,
+:root[data-theme='dark'] .contact-section,
+:root[data-theme='dark'] .site-footer,
+:root[data-theme='dark'] .password-reset-page {
+  border-color: var(--theme-border);
+  background: var(--color-cream);
+}
+
+:root[data-theme='dark'] .solution-card,
+:root[data-theme='dark'] .contact-panel,
+:root[data-theme='dark'] .contact-overview,
+:root[data-theme='dark'] .contact-form,
+:root[data-theme='dark'] .why-carousel,
+:root[data-theme='dark'] .public-offers-state,
+:root[data-theme='dark'] .email-plan-section,
+:root[data-theme='dark'] .hosting-plan-section {
+  border-color: var(--theme-border);
+  color: var(--color-ink);
+  background: var(--theme-surface);
+}
+
+:root[data-theme='dark'] .solution-card:hover,
+:root[data-theme='dark'] .domain-search-extension,
+:root[data-theme='dark'] .domain-cart-trigger,
+:root[data-theme='dark'] .domain-search-extension-actions button,
+:root[data-theme='dark'] .domain-filter-button,
+:root[data-theme='dark'] .offer-select {
+  border-color: var(--theme-border);
+  color: var(--color-ink);
+  background: var(--theme-surface-raised);
+}
+
+:root[data-theme='dark'] .login-form input,
+:root[data-theme='dark'] .password-input-wrap input,
+:root[data-theme='dark'] .contact-field input,
+:root[data-theme='dark'] .contact-field textarea,
+:root[data-theme='dark'] .domain-search-name input,
+:root[data-theme='dark'] .domain-search-extension-filter input,
+:root[data-theme='dark'] .registration-name-fields input,
+:root[data-theme='dark'] .admin-dashboard input,
+:root[data-theme='dark'] .admin-dashboard select,
+:root[data-theme='dark'] .admin-dashboard textarea {
+  border-color: var(--theme-border);
+  color: var(--color-ink);
+  background: var(--theme-surface-soft);
+}
+
+:root[data-theme='dark'] input::placeholder,
+:root[data-theme='dark'] textarea::placeholder {
+  color: #8b9c92;
+}
+
+:root[data-theme='dark'] .login-close,
+:root[data-theme='dark'] .nav-user-avatar,
+:root[data-theme='dark'] .public-offers-icon,
+:root[data-theme='dark'] .solution-icon,
+:root[data-theme='dark'] .checkout-empty-icon {
+  border-color: var(--theme-border);
+  color: var(--color-green);
+  background: var(--theme-surface-raised);
+}
+
+:root[data-theme='dark'] .login-form label,
+:root[data-theme='dark'] .hero-description,
+:root[data-theme='dark'] .hero-rotating-copy p,
+:root[data-theme='dark'] .hero-proof p,
+:root[data-theme='dark'] .trust-items span,
+:root[data-theme='dark'] .trust-strip-inner > p,
+:root[data-theme='dark'] .section-heading > p,
+:root[data-theme='dark'] .solution-card > p,
+:root[data-theme='dark'] .contact-panel > div > p,
+:root[data-theme='dark'] .contact-overview p,
+:root[data-theme='dark'] .footer-bottom,
+:root[data-theme='dark'] .public-offers-back,
+:root[data-theme='dark'] .public-offers-intro,
+:root[data-theme='dark'] .public-offers-rotating-copy p,
+:root[data-theme='dark'] .offer-description,
+:root[data-theme='dark'] .offer-entitlements ul,
+:root[data-theme='dark'] .checkout-back,
+:root[data-theme='dark'] .checkout-intro,
+:root[data-theme='dark'] .checkout-state p,
+:root[data-theme='dark'] .admin-page-subtitle,
+:root[data-theme='dark'] .admin-panel-heading p,
+:root[data-theme='dark'] .admin-services-heading p,
+:root[data-theme='dark'] .admin-metric-card p,
+:root[data-theme='dark'] .admin-metric-card > span,
+:root[data-theme='dark'] .why-slide-copy p {
+  color: var(--color-muted);
+}
+
+:root[data-theme='dark'] .public-offer-description,
+:root[data-theme='dark'] .public-offer-pricing-details p,
+:root[data-theme='dark'] .public-offer-included ul,
+:root[data-theme='dark'] .email-plan-card dt,
+:root[data-theme='dark'] .email-plan-card dd,
+:root[data-theme='dark'] .hosting-plan-card dt,
+:root[data-theme='dark'] .hosting-plan-card dd,
+:root[data-theme='dark'] .domain-result-pricing dt,
+:root[data-theme='dark'] .domain-cart-item > p,
+:root[data-theme='dark'] .domain-cart-empty,
+:root[data-theme='dark'] .admin-profile-pill small,
+:root[data-theme='dark'] .admin-updated-label,
+:root[data-theme='dark'] .admin-table th,
+:root[data-theme='dark'] .admin-table td small,
+:root[data-theme='dark'] .admin-table td,
+:root[data-theme='dark'] .admin-create-form label,
+:root[data-theme='dark'] .admin-create-form input,
+:root[data-theme='dark'] .admin-create-form select {
+  color: var(--color-muted);
+}
+
+:root[data-theme='dark'] .domain-result h3,
+:root[data-theme='dark'] .domain-cart-header h2,
+:root[data-theme='dark'] .domain-cart-item-heading h3,
+:root[data-theme='dark'] .domain-result-pricing dd,
+:root[data-theme='dark'] .email-plan-price strong,
+:root[data-theme='dark'] .hosting-plan-price strong,
+:root[data-theme='dark'] .public-offer-price strong,
+:root[data-theme='dark'] .offer-price strong,
+:root[data-theme='dark'] .email-plan-card h3,
+:root[data-theme='dark'] .hosting-plan-card h3,
+:root[data-theme='dark'] .admin-table td > strong,
+:root[data-theme='dark'] .admin-create-form input,
+:root[data-theme='dark'] .admin-create-form select {
+  color: var(--color-ink);
+}
+
+:root[data-theme='dark'] .admin-table th,
+:root[data-theme='dark'] .admin-table tbody tr,
+:root[data-theme='dark'] .admin-create-form,
+:root[data-theme='dark'] .admin-unavailable-grid > div,
+:root[data-theme='dark'] .admin-tabs button {
+  border-color: var(--theme-border);
+  background: var(--theme-surface-soft);
+}
+
+:root[data-theme='dark'] .contact-panel,
+:root[data-theme='dark'] .contact-overview,
+:root[data-theme='dark'] .contact-form,
+:root[data-theme='dark'] .public-offer-card,
+:root[data-theme='dark'] .email-plan-card,
+:root[data-theme='dark'] .hosting-plan-card,
+:root[data-theme='dark'] .domain-result,
+:root[data-theme='dark'] .offer-card,
+:root[data-theme='dark'] .admin-panel {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+}
+
+:root[data-theme='dark'] .login-divider::before,
+:root[data-theme='dark'] .login-divider::after,
+:root[data-theme='dark'] .offer-details {
+  background: var(--theme-border);
+}
+
+:root[data-theme='dark'] .offer-details,
+:root[data-theme='dark'] .admin-table th,
+:root[data-theme='dark'] .admin-table td,
+:root[data-theme='dark'] .admin-tabs,
+:root[data-theme='dark'] .footer-bottom {
+  border-color: var(--theme-border);
+}
+
+:root[data-theme='dark'] .offer-details strong,
+:root[data-theme='dark'] .domain-search-heading h2,
+:root[data-theme='dark'] .public-offers-title h1,
+:root[data-theme='dark'] .public-offers-state h1,
+:root[data-theme='dark'] .public-offers-state h2,
+:root[data-theme='dark'] .why-slide-copy h3,
+:root[data-theme='dark'] .admin-table td {
+  color: var(--color-ink);
+}
+
+:root[data-theme='dark'] .admin-metric-card.metric-green,
+:root[data-theme='dark'] .admin-metric-card.metric-lime,
+:root[data-theme='dark'] .admin-metric-card.metric-peach,
+:root[data-theme='dark'] .admin-metric-card.metric-blue {
+  border-color: var(--theme-border);
+  background: var(--theme-surface-raised);
+}
+
+:root[data-theme='dark'] .admin-metric-icon,
+:root[data-theme='dark'] .admin-donut::before,
+:root[data-theme='dark'] .admin-profile-pill {
+  color: var(--color-ink);
+  background: var(--theme-surface-soft);
+}
+
+:root[data-theme='dark'] .payment-method {
+  border-color: var(--theme-border);
+  background: var(--theme-surface-raised);
+}
+
+:root[data-theme='dark'] .payment-method:has(input:checked) {
+  border-color: var(--color-green);
+  background: #20392e;
+}

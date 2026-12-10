@@ -1,0 +1,32 @@
+.auth-brand {
+  display: flex;
+  margin-bottom: 22px;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.auth-brand > img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+}
+
+.auth-brand > span > span {
+  color: var(--color-green);
+}
+
+.login-dialog-register .auth-brand {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 480px) {
+  .auth-brand {
+    font-size: 19px;
+  }
+}
